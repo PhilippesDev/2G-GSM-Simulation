@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="93f26dbf-e6d3-4fdd-a663-ba64ff6526ab" name="Changes" comment="[#1]test">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Events/RefreshEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Events/RefreshEvent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Events/RefreshListner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Events/RefreshListner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Exeptions/NumberNotFoundExeption.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Exeptions/NumberNotFoundExeption.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Panels/LayerPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Panels/LayerPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Panels/PanelTemplate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Panels/PanelTemplate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Panels/VBDpanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Panels/VBDpanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Panels/VRDpanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Panels/VRDpanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Visualisations/LayerVisual.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Visualisations/LayerVisual.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Visualisations/StationVisual.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Visualisations/StationVisual.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Visualisations/VBDvisual.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Visualisations/VBDvisual.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Visualisations/VRDvisual.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Visualisations/VRDvisual.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Graphics/Window.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Graphics/Window.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/InterfaceLink/StationLink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/InterfaceLink/StationLink.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/InterfaceLink/VBDlink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/InterfaceLink/VBDlink.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/InterfaceLink/VRDlink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/InterfaceLink/VRDlink.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/FileHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/FileHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/Message.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/Message.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/Station.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/Station.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/StationType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/StationType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/VBD.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/VBD.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Logic/VRD.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Logic/VRD.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2Pp7WQ5xDgvWm8daL1WCwGOdTqd" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="GuiSet03" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="93f26dbf-e6d3-4fdd-a663-ba64ff6526ab" name="Changes" comment="" />
+      <created>1684142204056</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1684142204056</updated>
+      <workItem from="1684142205744" duration="46886000" />
+      <workItem from="1685122366905" duration="5122000" />
+      <workItem from="1685128508150" duration="6918000" />
+      <workItem from="1685172375480" duration="37456000" />
+      <workItem from="1685278252267" duration="12896000" />
+      <workItem from="1685291712453" duration="2860000" />
+      <workItem from="1685294589046" duration="70000" />
+      <workItem from="1685294661373" duration="18000" />
+      <workItem from="1685294685231" duration="2180000" />
+      <workItem from="1690886412544" duration="463000" />
+    </task>
+    <task id="LOCAL-00001" summary="init">
+      <created>1684163803479</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1684163803479</updated>
+    </task>
+    <task id="LOCAL-00002" summary="init">
+      <created>1684264831780</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1684264831780</updated>
+    </task>
+    <task id="LOCAL-00003" summary="init">
+      <created>1684332963560</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1684332963560</updated>
+    </task>
+    <task id="LOCAL-00004" summary="init">
+      <created>1684401979354</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1684401979354</updated>
+    </task>
+    <task id="LOCAL-00005" summary="addPanelTemplate">
+      <created>1684402847189</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1684402847189</updated>
+    </task>
+    <task id="LOCAL-00006" summary="guiImplementation">
+      <created>1684593608068</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1684593608068</updated>
+    </task>
+    <task id="LOCAL-00007" summary="CleanUPofGUI">
+      <created>1685126029626</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1685126029626</updated>
+    </task>
+    <task id="LOCAL-00008" summary="ThreadsFirstEncounter">
+      <created>1685135432992</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1685135432992</updated>
+    </task>
+    <task id="LOCAL-00009" summary="ComponentsRefreshmentViaThread">
+      <created>1685180904430</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1685180904430</updated>
+    </task>
+    <task id="LOCAL-00010" summary="ThreadShaninigans">
+      <created>1685194812018</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1685194812018</updated>
+    </task>
+    <task id="LOCAL-00011" summary="ThreadShaninigans">
+      <created>1685197573551</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1685197573551</updated>
+    </task>
+    <task id="LOCAL-00012" summary="[#1]Beta Version 0.1&#10;Fixed: Odświerzanie nowo utworzonych stacji">
+      <created>1685270555272</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1685270555272</updated>
+    </task>
+    <task id="LOCAL-00013" summary="[#1]Beta Version 0.2&#10;Fixed: Warnings &#10;New: Documentation">
+      <created>1685281007618</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1685281007618</updated>
+    </task>
+    <task id="LOCAL-00014" summary="[#1]Beta Version 0.3&#10;Fixed: Threads Synchronisation&#10;Fixed: New Color Palette&#10;Fixed: Better Graphic Design">
+      <created>1685286833481</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1685286833481</updated>
+    </task>
+    <task id="LOCAL-00015" summary="[#1]Beta Version 0.3&#10;Fixed: Threads Synchronisation&#10;Fixed: New Color Palette&#10;Fixed: Better Graphic Design">
+      <created>1685286843102</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1685286843102</updated>
+    </task>
+    <task id="LOCAL-00016" summary="[#1]Beta Version 0.4&#10;Fixed: Deleted layer sends all messages in station with no delay">
+      <created>1685287300024</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1685287300024</updated>
+    </task>
+    <task id="LOCAL-00017" summary="[#1]Beta Version 0.5&#10;Fixed: VBD and Station will now display in console if the VRD is missing">
+      <created>1685289144994</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1685289144994</updated>
+    </task>
+    <task id="LOCAL-00018" summary="[#1]Beta Version 0.6&#10;Fixed: Minor Bug Fix">
+      <created>1685291283108</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1685291283108</updated>
+    </task>
+    <task id="LOCAL-00019" summary="[#1]Beta Version 0.6&#10;Fixed: Minor Bug Fix">
+      <created>1685291310481</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1685291310481</updated>
+    </task>
+    <task id="LOCAL-00020" summary="[#1]test">
+      <created>1685291809406</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1685291809406</updated>
+    </task>
+    <task id="LOCAL-00021" summary="[#1]test">
+      <created>1685291846349</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1685291846349</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init" />
+    <MESSAGE value="addPanelTemplate" />
+    <MESSAGE value="guiImplementation" />
+    <MESSAGE value="CleanUPofGUI" />
+    <MESSAGE value="ThreadsFirstEncounter" />
+    <MESSAGE value="ComponentsRefreshmentViaThread" />
+    <MESSAGE value="ThreadShaninigans" />
+    <MESSAGE value="[#1]Beta Version 0.1&#10;Fixed: Odświerzanie nowo utworzonych stacji" />
+    <MESSAGE value="[#1]Beta Version 0.2&#10;Fixed: Warnings &#10;New: Documentation" />
+    <MESSAGE value="[#1]Beta Version 0.3&#10;Fixed: Threads Synchronisation&#10;Fixed: New Color Palette&#10;Fixed: Better Graphic Design" />
+    <MESSAGE value="[#1]Beta Version 0.4&#10;Fixed: Deleted layer sends all messages in station with no delay" />
+    <MESSAGE value="[#1]Beta Version 0.5&#10;Fixed: VBD and Station will now display in console if the VRD is missing" />
+    <MESSAGE value="[#1]Beta Version 0.6&#10;Fixed: Minor Bug Fix" />
+    <MESSAGE value="[#1]test" />
+    <option name="LAST_COMMIT_MESSAGE" value="[#1]test" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Graphics/Panels/LayerPanel.java</url>
+          <line>72</line>
+          <properties class="Graphics.Panels.LayerPanel" method="handleDeleteButtonAction">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
